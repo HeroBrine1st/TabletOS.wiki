@@ -45,7 +45,7 @@
 ### resetDrawDaemons()
 Очищает список демонов отрисовки.
 
-### drawChanges(redraw) !!! ИСПОЛЬЗУЙТЕ ТОЛЬКО ЭТУ ФУНКЦИЮ ДЛЯ ОТРИСОВКИ БУФЕРА !!! 
+### drawChanges(redraw)
 Идентична ### doubleBuffering.drawChanges(redraw), но вызывает демонов отрисовки. Если redraw равен true, перерисовывает весь экран.
 
 ### clearSandbox()
