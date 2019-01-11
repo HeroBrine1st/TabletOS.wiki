@@ -1,6 +1,7 @@
 Это документация библиотеки TabletOSGraphics.
 
 Внимание: библиотека использует библиотеку doubleBuffering. Используйте ее, если не хотите получить неправильные результаты.
+Библиотека полностью совместима со всеми графическими библиотеками. использующими [DoubleBuffering](http://github.com/IgorTimofeev/DoubleBuffering/)
 
 ###  drawButton(x,y,w,h,text,buttonColor,textColor):function(touchX,touchY) => boolean 
 Рисует кнопку в буфер. Возвращаемая функция проверяет, нажата ли кнопка или нет
